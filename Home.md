@@ -1,16 +1,21 @@
-## Welcome to HandyControl
-HandyControl is a WPF control library that rewrites almost all native styles and includes more than 50 additional controls (increasingly).
-### Requirements
-* .Net >= 4.0 or .Net Core >= 3.0
-* OS >= win7
-* IDE >= vs2019
-* C# >= 7.3
+<div dir="RTL">
 
-### Let's get started
+## به هَندی‌کنترل خوش‌آمدید!
 
-- [Quick Start](https://github.com/ghost1372/HandyControl/wiki/Quick-Start)
-- [Chinese Full Detail Documentation (incomplete)](https://handyorg.github.io/)
-- [English Full Detail Documentation (incomplete)](https://ghost1372.github.io)
-- [English Wiki Documentation](https://github.com/ghost1372/HandyControl/wiki/Documentation)
-- [French Wiki Documentation](https://github.com/BadNiiw/HandyControl/wiki)
-- [Releases and Release Notes](https://github.com/HandyOrg/HandyControl/releases)
+هَندی‌کنترل یک فریم‌ورک رابط کاربری از نوع بنیان نمایش ویندوز ( یا به اختصار WPF ) است که تقریبا تمام سبک‌های بومی متداول را جایگزین کرده و همچنین حاوی بیش از ۵۰ کنترل اضافی می‌باشد.
+
+### نیازمندی‌ها
+* دات. نت ورژن ۴ به بالا یا دات. نت Core ورژن ۳ به بالا
+* ویندوز ۷ یا نسخه‌های جدیدتر
+* ویژوال استدیو ۲۰۱۹
+* سی‌شارپ ۷.۳ یا جدیدتر
+
+### بیاید شروع کنیم
+
+- [شروع سریع](https://github.com/auggieball/HandyControls/wiki/Quick-Start)
+- [مستندات کامل به زبان چینی (تکمیل نشده)](https://handyorg.github.io/)
+- [مستندات کامل به زبان انگلیسی (تکمیل نشده)](https://ghost1372.github.io)
+- [مستندات جزئی به زبان انگلیسی](https://github.com/ghost1372/HandyControl/wiki/Documentation)
+- [مستندات جزئی به زبان فرانسوی](https://github.com/BadNiiw/HandyControl/wiki)
+- [نسخه‌های منتشر شده به همراه لیست تغییرات](https://github.com/HandyOrg/HandyControl/releases)
+</div>
