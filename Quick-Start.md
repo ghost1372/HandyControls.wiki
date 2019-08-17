@@ -1,26 +1,40 @@
-Follow these steps to use the HandyControl in your application.
+<div dir="RTL">
+برای استفاده از هَندی‌کنترل در برنامه‌ی خودتان، گام‌های زیر را دنبال کنید:
 
-## Easy Way
-just download and install handycontrol template from marketplace.
-in this way you dont need to add anything after installing hc, create new project with handycontrol template
+## راه ساده
+تنها کافیست قالب‌ هَندی‌کنترل را از فروشگاه دانلود و نصب نمایید.
 
-| [HandyControl](https://marketplace.visualstudio.com/items?itemName=HandyOrg.handycontrolforvs2019) | [HandyControls (Custom Version)](https://marketplace.visualstudio.com/items?itemName=MahdiHosseini.HandyControls) |
+در این روش، شما نیازی به اضافه کردن چیزهای دیگر پس از نصب هَندی‌کنترل ندارید. پروژه‌ی جدیدی با استفاده از قالب هَندی‌کنترل ایجاد نمایید.
+
+| [هَندی‌کنترل](https://marketplace.visualstudio.com/items?itemName=HandyOrg.handycontrolforvs2019) | [ هَندی‌کنترل (نسخه‌ی سفارشی)](https://marketplace.visualstudio.com/items?itemName=MahdiHosseini.HandyControls) |
 | ------------- | --------- |
 
 
 
-## Install HandyControl from Nuget
-[Install-Package HandyControl](https://www.nuget.org/packages/HandyControl)
+## نصب هَندی‌کنترل با استفاده از ناگِت
+[نسخه‌ی عادی در ناگِت](https://www.nuget.org/packages/HandyControl)
+
+کامَند زیر را در Package Manager وارد کنید.
 ```
 Install-Package HandyControl
 ```
-or you can use custom version based on handycontrol
+یا می‌توانید از نسخه‌ی سفارشی شده هَندی‌کنترل استفاده کنید
+(نسخه‌ی سفارشی شده حاوی تقویم شمسی و کلاس های هلپر می باشد)
 
-[Install-Package HandyControls](https://www.nuget.org/packages/HandyControls)
+لیست کامل کنترل های موجود در نسخه سفارشی از [اینجا ](https://github.com/ghost1372/HandyControls/wiki/Documentation#features-included-in-handycontrols-this-is-a-custom-version-based-on-original-handycontrol) قابل مشاهده است
+
+[نسخه‌ی سفارشی‌شده در ناگِت](https://www.nuget.org/packages/HandyControls)
 ```
 Install-Package HandyControls
 ```
-### Add code in App.xaml as follows
+</div>
+
+<div dir="RTL">
+
+### این تکه کد را به صورت زیر در App.xaml وارد کنید:
+
+</div>
+
 ```XML
 <Application.Resources>
     <ResourceDictionary>
@@ -32,7 +46,12 @@ Install-Package HandyControls
 </Application.Resources>
 ```
 
-### Change Window to BlurWindow and set Style to WindowBlur in your main window
+<div dir="RTL">
+
+### تکه کد زیر، سبک پنجره‌ی اصلی برنامه‌ی شما را به حالت محو شده تغییر می‌دهد:
+
+</div>
+
 ```XML
 <hc:BlurWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
