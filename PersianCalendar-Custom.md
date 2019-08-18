@@ -6,8 +6,6 @@ PersianCalendar
 ## Supported Method
 **GetSelectedDateToGregorianDate**
 
-**GetSelectedDateToHijriDate**
-
 **SelectedDateToString**
 
 
