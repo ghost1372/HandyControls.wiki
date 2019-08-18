@@ -1,6 +1,6 @@
-* [Home](Home)
+* [خانه](خانه)
   + [Quick Start](Quick-Start)
-* [Documentation](Documentation)
+* [مستندات](مستندات)
   + [Tools](Tools)
     + [Converters](ControlCommands)
     + [ControlCommands](ControlCommands)
