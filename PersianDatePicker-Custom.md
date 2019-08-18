@@ -6,6 +6,4 @@ PersianDatePicker
 ## Supported Method
 **GetSelectedDateToGregorianDate**
 
-**GetSelectedDateToHijriDate**
-
 **SelectedDateToString**
