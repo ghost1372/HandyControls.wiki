@@ -36,7 +36,7 @@ Install-Package HandyControl
 <div dir="LTR">
 
 ```
-Install-Package HandyControl
+Install-Package HandyControls
 ```
 
 </div>
