@@ -12,7 +12,7 @@
 
 ### بیاید شروع کنیم
 
-- [شروع سریع](https://github.com/auggieball/HandyControls/wiki/Quick-Start)
+- [شروع سریع](https://github.com/ghost1372/HandyControls/wiki/Quick-Start)
 - [مستندات کامل به زبان چینی (تکمیل نشده)](https://handyorg.github.io/)
 - [مستندات کامل به زبان انگلیسی (تکمیل نشده)](https://ghost1372.github.io)
 - [مستندات جزئی به زبان انگلیسی](https://github.com/ghost1372/HandyControl/wiki/Documentation)
