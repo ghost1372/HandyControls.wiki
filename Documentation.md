@@ -1,28 +1,35 @@
-### HandyControl supports Chinese and English languages All the text of the controls and messages will change with this, use this method to change the language
+<div dir="RTL">
 
-HandyControl supports the following languages:
+### هَندی‌کنترل از زبان‌های مختلفی پشتیبانی کرده و تمام متن کنترلرها و پیغام‌ها با استفاده از روش زیر به زبان مورد نظر شما تغییر پیدا ‌می‌کنند
 
-* Chinese (zh-cn) [Default]
-* English (en)
-* Persian (fa)
-* French (fr)
+هَندی‌کنترل از زبان‌های زیر پشتیبانی می‌کند:
 
-Set Language
+* چینی (zh-cn) [پیش‌فرض]
+* انگلیسی (en)
+* فارسی (fa)
+* فرانسوی (fr)
+
+### تنظیم زبان:
+</div>
+
 ```
-//Chinese
+//چینی
 ConfigHelper.Instance.SetLang("zh-cn");
 
-//English
+//انگلیسی
 ConfigHelper.Instance.SetLang("en");
 
-//Persian
+//فارسی
 ConfigHelper.Instance.SetLang("fa");
 
-//French
+//فرانسوی
 ConfigHelper.Instance.SetLang("fr");
 ```
 
-## The list of controls and Styles with documentation are listed below:
+<div dir="RTL">
+
+## لیست کنترلرها و سبک‌هایی که دارای مستندات می‌باشند در زیر آورده شده:
+</div>
 
 ### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
 <table>
@@ -208,8 +215,12 @@ HandyControl Support Attached Property for Some Controls
 
 ***
 
+<div dir="RTL">
 
-## Features included in [HandyControls](https://github.com/ghost1372/HandyControls) (**This is a custom version based on original HandyControl**)
+## ویژگی هایی که در نسخه غیر رسمی [هَندی کنترل](https://github.com/ghost1372/HandyControls) وجود دارند 
+
+</div>
+
 <table>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/MainContentBackground-Custom">MainContentBackground</a></td>
