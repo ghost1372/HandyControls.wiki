@@ -17,21 +17,29 @@
 [نسخه‌ی عادی در ناگِت](https://www.nuget.org/packages/HandyControl)
 
 کامَند زیر را در Package Manager وارد کنید.
+
+<div dir="LTR">
+
 ```
 Install-Package HandyControl
 ```
+
+</div>
+
 یا می‌توانید از نسخه‌ی سفارشی شده هَندی‌کنترل استفاده کنید
 (نسخه‌ی سفارشی شده حاوی تقویم شمسی و کلاس های هلپر می باشد)
 
 لیست کامل کنترل های موجود در نسخه سفارشی از [اینجا ](https://github.com/ghost1372/HandyControls/wiki/Documentation#%D9%88%DB%8C%DA%98%DA%AF%DB%8C-%D9%87%D8%A7%DB%8C%DB%8C-%DA%A9%D9%87-%D8%AF%D8%B1-%D9%86%D8%B3%D8%AE%D9%87-%D8%BA%DB%8C%D8%B1-%D8%B1%D8%B3%D9%85%DB%8C-%D9%87%D9%8E%D9%86%D8%AF%DB%8C-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF) قابل مشاهده است
 
 [نسخه‌ی سفارشی‌شده در ناگِت](https://www.nuget.org/packages/HandyControls)
-```
-Install-Package HandyControls
-```
-</div>
 
-<div dir="RTL">
+<div dir="LTR">
+
+```
+Install-Package HandyControl
+```
+
+</div>
 
 ### این تکه کد را به صورت زیر در App.xaml وارد کنید:
 
