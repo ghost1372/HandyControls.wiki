@@ -26,4 +26,4 @@ you can use **InfoElement** Attached Property, For more information about **Info
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/DataPicker.jpg)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/DataPicker.jpg)

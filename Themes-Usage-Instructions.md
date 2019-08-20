@@ -39,7 +39,7 @@ then in your window make sure your Controls background is **Transparent**
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/BlurWindow.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/BlurWindow.png)
 
 ***
 
@@ -77,4 +77,4 @@ now you can change your accent color from every where Do that in this way:
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DarkTheme.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/DarkTheme.png)

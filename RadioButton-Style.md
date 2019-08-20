@@ -56,4 +56,4 @@ this styles also have horizontal and vertical capabilities just set Orientation
 ***
 
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/RadioButton.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/RadioButton.png)

@@ -7,4 +7,4 @@ This just replaces the standard ListBox when you drop in the library, nothing fa
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ListBox.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ListBox.png)

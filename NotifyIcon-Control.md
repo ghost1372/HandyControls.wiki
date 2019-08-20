@@ -46,4 +46,4 @@ private void ButtonPush_OnClick(object sender, RoutedEventArgs e) => NotifyIconC
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/NotifyIcon.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/NotifyIcon.png)

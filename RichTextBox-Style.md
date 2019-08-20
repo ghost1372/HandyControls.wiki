@@ -18,4 +18,4 @@ This just replaces the standard RichTextBox when you drop in the library, nothin
 ```
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/RichTextBox.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/RichTextBox.png)

@@ -23,4 +23,4 @@ This just replaces the standard ToolBar when you drop in the library, nothing fa
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ToolBar.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ToolBar.png)

@@ -6,7 +6,7 @@ To use the Window Control, you need to change Window to **BlurWindow** and set S
 ```
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/BlurWindow.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/BlurWindow.png)
 
 ***
 ### Attached Properties
@@ -68,4 +68,4 @@ If you want to put objects, you should use it in this way
 ### 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DarkTheme.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/DarkTheme.png)

@@ -11,4 +11,4 @@ you can use **TipElement** Attached Property, For more information about **TipEl
 ```
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/Slider.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Slider.png)

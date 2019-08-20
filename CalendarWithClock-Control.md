@@ -12,4 +12,4 @@ you can change calendar ui culture:
 ConfigHelper.Instance.SetLang("en-us");
 ```
 ***
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CalendarWithClock.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/CalendarWithClock.png)

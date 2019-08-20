@@ -32,4 +32,4 @@ This just replaces the standard Menu when you drop in the library, nothing fancy
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ContextMenu.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ContextMenu.png)

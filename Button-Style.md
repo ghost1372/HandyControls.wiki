@@ -26,4 +26,4 @@ if you want to use image inside button you should use **IconElement** Attached P
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/Button.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Button.png)

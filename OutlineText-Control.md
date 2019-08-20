@@ -20,4 +20,4 @@ To use brushes, you should set **Stroke** and **Fill**
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/OutlineText.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/OutlineText.png)

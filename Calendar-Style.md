@@ -8,4 +8,4 @@ ConfigHelper.Instance.SetLang("en-us");
 ```
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/Calendar.jpg)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Calendar.jpg)

@@ -23,4 +23,4 @@ you can use **TitleElement** Attached Property, For more information about **Tit
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/GroupBox.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/GroupBox.png)

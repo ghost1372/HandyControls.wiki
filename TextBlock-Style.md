@@ -21,4 +21,4 @@ To use brushes, you should set Style
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TextBlock.jpg)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/TextBlock.jpg)

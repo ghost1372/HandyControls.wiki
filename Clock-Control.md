@@ -13,4 +13,4 @@ then in your xaml
 <hc:ListClock/>
 ```
 ***
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Clock.jpg)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Clock.jpg)

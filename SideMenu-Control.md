@@ -43,4 +43,4 @@ then in your xaml
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/SideMenu.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/SideMenu.png)

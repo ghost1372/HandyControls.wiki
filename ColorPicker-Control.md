@@ -29,4 +29,4 @@ var picker = SingleOpenHelper.CreateControl<ColorPicker>();
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/ColorPicker.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ColorPicker.gif)

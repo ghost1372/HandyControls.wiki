@@ -22,4 +22,4 @@ if you want to use watermark or you want to show a message that user must select
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ComboBox.jpg)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ComboBox.jpg)

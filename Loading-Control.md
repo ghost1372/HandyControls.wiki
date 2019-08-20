@@ -27,4 +27,4 @@ then in your xaml
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Loading.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Loading.gif)

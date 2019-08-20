@@ -17,4 +17,4 @@ To automatically change the brushes by changing the application's theme You shou
 |DefaultBrush| DarkDefaultBrush | DarkMaskBrush | DarkOpacityBrush |
 ***
 
-![](https://github.com/handyorg/HandyControl/blob/master/Resources/Brush.png)
+![](https://github.com/handyorg/HandyOrgResource/blob/master/HandyControl/Resources/Brush.png)

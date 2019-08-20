@@ -8,4 +8,4 @@ then in your xaml
 <hc:FlipClock/>
 ```
 ***
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/FlipClock.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/FlipClock.gif)

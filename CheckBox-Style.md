@@ -7,4 +7,4 @@ This just replaces the standard checkbox when you drop in the library, nothing f
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/CheckBox.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/CheckBox.png)

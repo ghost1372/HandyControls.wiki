@@ -4,4 +4,4 @@ Imagine that you want to create a tutorial in your app or just want to make the 
 for more informations see [StepBar Demo](https://github.com/HandyOrg/HandyControl/blob/master/src/Shared/HandyControlDemo_Shared/UserControl/Controls/StepBarDemoCtl.xaml)
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/StepBar.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/StepBar.png)

@@ -32,4 +32,4 @@ This just replaces the standard TabControl when you drop in the library, nothing
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TabControl.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/TabControl.png)

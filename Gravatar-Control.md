@@ -27,4 +27,4 @@ you can set image in source but first you should set Style
 ```
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/Gravatar.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Gravatar.gif)

@@ -26,4 +26,4 @@ Then add this Attached Property
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/DataGrid.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/DataGrid.png)

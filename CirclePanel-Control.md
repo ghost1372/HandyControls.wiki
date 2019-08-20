@@ -50,4 +50,4 @@ now in your xaml
 | Diameter                 | The size of the panel can be specified by its diameter |
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CirclePanel.jpg)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/CirclePanel.jpg)

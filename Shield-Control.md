@@ -26,4 +26,4 @@ if you want to use Link, you should use **LinkElement** Attached Property, For m
 | Command | By Using it, The command executes by clicking on the shield |
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Shield.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Shield.png)

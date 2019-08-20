@@ -7,4 +7,4 @@ This just replaces the standard TreeView when you drop in the library, nothing f
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TreeView.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/TreeView.png)

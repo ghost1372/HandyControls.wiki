@@ -18,4 +18,4 @@ To use brushes, you should set Style
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ProgressBar.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ProgressBar.gif)

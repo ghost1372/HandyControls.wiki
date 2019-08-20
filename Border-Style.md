@@ -17,4 +17,4 @@ you can use **BorderElement** Attached Property, For more information about **Bo
 
 ***
 
-![Border](https://github.com/HandyOrg/HandyControl/blob/master/Resources/Border.png)
+![Border](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Border.png)

@@ -22,4 +22,4 @@ then in your xaml
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Magnifier.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Magnifier.png)

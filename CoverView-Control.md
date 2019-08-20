@@ -49,4 +49,4 @@ if you want to bind your data to ItemsSource you can do it like this
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CoverView.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/CoverView.gif)

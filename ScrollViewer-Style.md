@@ -8,4 +8,4 @@ This just replaces the standard ScrollViewer when you drop in the library, nothi
 ```
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ScrollViewer.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ScrollViewer.png)

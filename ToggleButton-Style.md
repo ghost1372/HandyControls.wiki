@@ -28,4 +28,4 @@ you can use **IconElement**, **StatusSwitchElement**, **IconSwitchElement** Atta
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ToggleButton.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ToggleButton.png)

@@ -37,4 +37,4 @@ if you want to use FluidMoveBehavior, you should use **PanelElement** Attached P
 | BehaviorXY400 |
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/WaterfallPanel.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/WaterfallPanel.png)

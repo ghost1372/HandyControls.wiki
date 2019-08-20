@@ -24,4 +24,4 @@ then in your xaml
 | IsCenter                 | put image in center screen                      |
 
 ***
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Carousel.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Carousel.gif)

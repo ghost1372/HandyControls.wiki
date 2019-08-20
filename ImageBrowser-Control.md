@@ -16,4 +16,4 @@ new ImageBrowser(new Uri("pack://application:,,,/Resources/Img/1.jpg")).Show();
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/ImageBrowser.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ImageBrowser.gif)

@@ -35,4 +35,4 @@ To use Brushes, you should set Style
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/ProgressButton.png)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/ProgressButton.png)

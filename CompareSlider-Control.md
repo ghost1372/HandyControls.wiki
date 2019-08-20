@@ -28,5 +28,5 @@ then in your xaml
 | Orientation          | By using this property, you can use it horizontally or vertically |
 
 ***
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CompareSlider-h.gif)
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CompareSlider-v.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/CompareSlider-h.gif)
+![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/CompareSlider-v.gif)

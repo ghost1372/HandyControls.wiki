@@ -9,7 +9,7 @@ PanelElement Contains
 </tr>
 <tr>
 <td>FluidMoveBehavior</td>
-<td>Gets or sets </td>
+<td>FluidMoveBehavior allows a component to move smoothly between two positions.</td>
 </tr>
 </table>
 
